@@ -153,6 +153,9 @@ map file being generated
 ##### 4. 다시 nomos lib 
 
 - nomos 계정에서 위 lib들을 하나씩 찾아가서 make 한다. 
+- 만약 compile이 실패하면 해당 모듈이 module.cfg에서 주석처리 되어있는지 확인한다. 
+ - 특정 모듈이 주석처리되었을 수도 있고,  
+ - #if defined(host명)으로 막아둔 경우도 있다. 
 
 ##### 5. 다시 metisON 
 

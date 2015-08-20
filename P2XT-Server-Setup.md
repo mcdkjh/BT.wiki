@@ -124,13 +124,13 @@ MariaDB [P2XT]> show databases;
 
 ### Compile 방법  
 
-##### nomos lib   
+##### 1.nomos lib   
  - nomos 계정에서 makeall 실행 
 
-##### p2xt lib 
+##### 2. p2xt lib 
  - p2xt 계정에서 makeall 실행 
  
-##### p2xt metisON 
+##### 3. p2xt metisON 
  - /home/p2xt/lib/metisON/include/cofig.h의 METICSV_SERVER_PORT 값을 4885로 수정한다. 
  - /home/p2xt/lib/metisON/src에서 make하면 아래와 같이 링크 실패 발생한다. 
 
@@ -150,11 +150,11 @@ nm --print-file-name --line-numbers --numeric-sort p2_main > p2_main.map &
 map file being generated
 ```
 
-##### 다시 nomos lib 
+##### 4. 다시 nomos lib 
 
 - nomos 계정에서 위 lib들을 하나씩 찾아가서 make 한다. 
 
-##### 다시 metisON 
+##### 5. 다시 metisON 
 
 - /home/p2xt/lib/metisON/src에서 make 실행 
  - p2xt_main 실행 파일 생성 완료 !!! 

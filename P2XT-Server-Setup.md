@@ -23,7 +23,7 @@
 
 - p2x에서 account를 복사해서 p2xt를 만든다. 
 
- - [VCS_3.7_Linux전용_Account_복사해서_만들기_1.0.pdf](http://intra.novonetworks.com:8073/p2x/P2XT/uploads/cc6e430a73786efed8b9e35309028150/VCS_3.7_Linux전용_Account_복사해서_만들기_1.0.pdf)
+ - [VCS 3.7 Linux전용 Account 복사해서 만들기 1.0.pdf] (http://intra.novonetworks.com:8073/p2x/P2XT/uploads/cc6e430a73786efed8b9e35309028150/VCS_3.7_Linux전용_Account_복사해서_만들기_1.0.pdf)
 
  - account 생성을 위의 문서처럼 명령어로 해도 되지만, Ubuntu 콘솔 UI로 하는 것이 좀더 편하다. 
 
@@ -31,11 +31,11 @@
 
 - nomos -> p2xt 로긴시 password 생략하는 방법 
 
- - [SSH_Password_없이_로긴_방법_1.3.pdf](http://intra.novonetworks.com:8073/p2x/P2XT/uploads/6aa59575aa036c422d7b6b6bdbc9d6cf/SSH_Password_없이_로긴_방법_1.3.pdf)
+ - [SSH Password 없이 로긴 방법 1.3.pdf](http://intra.novonetworks.com:8073/p2x/P2XT/uploads/6aa59575aa036c422d7b6b6bdbc9d6cf/SSH_Password_없이_로긴_방법_1.3.pdf)
 
 - p2x에서 복사한 소스를 p2xt svn에 commit하는 방법 
 
- - [svn_사용하기_1.4.doc](http://intra.novonetworks.com:8073/p2x/P2XT/uploads/4d91745d4ea182682ca66b71e59f9e6e/svn_사용하기_1.4.doc)
+ - [svn 사용하기 1.4.doc](http://intra.novonetworks.com:8073/p2x/P2XT/uploads/4d91745d4ea182682ca66b71e59f9e6e/svn_사용하기_1.4.doc)
 
 ### VCS 이슈  
 
@@ -124,7 +124,7 @@ MariaDB [P2XT]> show databases;
 
 - 만약 Maria DB를 최초 설치하는 경우라면 아래 문서를 참고한다. 
 
- - [P2NMS_서버_설치_가이드_1.1.pdf](http://intra.novonetworks.com:8073/p2x/P2XT/uploads/a5e13edeb082dddf89c41c9ed609337b/P2NMS_서버_설치_가이드_1.1.pdf)
+ - [P2NMS 서버 설치 가이드 1.1.pdf](http://intra.novonetworks.com:8073/p2x/P2XT/uploads/a5e13edeb082dddf89c41c9ed609337b/P2NMS_서버_설치_가이드_1.1.pdf)
 
 
 ### Rebuild 이슈 

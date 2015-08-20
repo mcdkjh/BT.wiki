@@ -24,32 +24,28 @@
 - p2x에서 account를 복사해서 p2xt를 만든다. 
 
  - [VCS 3.7 Linux전용 Account 복사해서 만들기 1.0.pdf] (http://intra.novonetworks.com:8073/p2x/P2XT/uploads/cc6e430a73786efed8b9e35309028150/VCS_3.7_Linux전용_Account_복사해서_만들기_1.0.pdf)
-
  - account 생성을 위의 문서처럼 명령어로 해도 되지만, Ubuntu 콘솔 UI로 하는 것이 좀더 편하다. 
-
  - .cshrc 및 .vimrc 는 SVN 관리 대상이 아니므로 적절히 복사해서 수정해서 사용한다. 
 
 - nomos -> p2xt 로긴시 password 생략하는 방법 
-
  - [SSH Password 없이 로긴 방법 1.3.pdf](http://intra.novonetworks.com:8073/p2x/P2XT/uploads/6aa59575aa036c422d7b6b6bdbc9d6cf/SSH_Password_없이_로긴_방법_1.3.pdf)
 
 - p2x에서 복사한 소스를 p2xt svn에 commit하는 방법 
-
  - [svn 사용하기 1.4.doc](http://intra.novonetworks.com:8073/p2x/P2XT/uploads/4d91745d4ea182682ca66b71e59f9e6e/svn_사용하기_1.4.doc)
+
 
 ### VCS 이슈  
 
 - 최초에 반드시 "vcs_reconfig4 current" 명령어를 수행해야 한다. (계정별로 각각) 
-- 로그 아웃하고 다시 로그인 한다. 
+- 로그 아웃하고 다시 로그인 한다.
 - 이후부터 v, p, lib, module 등의 명령어를 사용할 수 있게 된다. 
-
 - p2xt의 /home/p2xt/versions/current/module.cfg에서 metisON 실행 파일명을 p2xt_main으로 수정한다. 
 
 ```
 *MODULE8106 (metisON)
-SOURCE:         $(LINUX_LIB)/metisON/src
-INCLUDE:        $(LINUX_LIB)/metisON/include            oni
-MAKEFILE:       $(LINUX_LIB)/metisON/src      LINUX     on,all           <p2xt_main>
+SOURCE:   $(LINUX_LIB)/metisON/src
+INCLUDE:  $(LINUX_LIB)/metisON/include         oni
+MAKEFILE: $(LINUX_LIB)/metisON/src      LINUX  on,all   <p2xt_main>
 ```
 
 ### 서버 포트 이슈 
@@ -123,19 +119,18 @@ MariaDB [P2XT]> show databases;
 ```
 
 - 만약 Maria DB를 최초 설치하는 경우라면 아래 문서를 참고한다. 
-
  - [P2NMS 서버 설치 가이드 1.1.pdf](http://intra.novonetworks.com:8073/p2x/P2XT/uploads/a5e13edeb082dddf89c41c9ed609337b/P2NMS_서버_설치_가이드_1.1.pdf)
 
 
-### Rebuild 이슈 
+### Compile 방법  
 
-- nomos lib rebuild 
+##### nomos lib   
  - nomos 계정에서 makeall 실행 
 
-- p2xt lib rebuild 
+##### p2xt lib 
  - p2xt 계정에서 makeall 실행 
  
-- p2xt metisON rebuild 
+##### p2xt metisON 
  - /home/p2xt/lib/metisON/include/cofig.h의 METICSV_SERVER_PORT 값을 4885로 수정한다. 
  - /home/p2xt/lib/metisON/src에서 make하면 아래와 같이 링크 실패 발생한다. 
 
@@ -155,11 +150,14 @@ nm --print-file-name --line-numbers --numeric-sort p2_main > p2_main.map &
 map file being generated
 ```
 
-- nomos 계정에서 위 lib들을 하나씩 찾아가서 make 한다. 
-   
-- 다시 /home/p2xt/lib/metisON/src에서 make 실행 
- - p2xt_main 실행 파일 생성 완료 !!! 
+##### 다시 nomos lib 
 
+- nomos 계정에서 위 lib들을 하나씩 찾아가서 make 한다. 
+
+##### 다시 metisON 
+
+- /home/p2xt/lib/metisON/src에서 make 실행 
+ - p2xt_main 실행 파일 생성 완료 !!! 
 - p2xt_main app 으로 실행해본다. 
  - 주의 : /opt/p2xt/data 디렉토리가 반드시 생성되어 있어야 한다. 
  - 만약 수행 실패하면 limer를 돌려서 log를 확인해본다. 

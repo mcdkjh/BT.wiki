@@ -124,7 +124,7 @@ MariaDB [P2XT]> show databases;
 
 ### Compile 방법  
 
-##### 1.nomos lib   
+##### 1. nomos lib   
  - nomos 계정에서 makeall 실행 
 
 ##### 2. p2xt lib 

@@ -2,7 +2,7 @@
 
 #### Push 실패 
 
-프로젝트에 최초 푸시하려는 아래와 같이 실패가 되었다. 
+프로젝트에 최초 푸시하려는데 아래와 같이 실패가 되었다. 
 
 ```
 git -c diff.mnemonicprefix=false -c core.quotepath=false push -v --set-upstream origin master:master

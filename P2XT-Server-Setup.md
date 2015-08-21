@@ -5,7 +5,7 @@
 - OS : Ubuntu 12.04.5 LTS 64bit 
 - Memory : 8 GB 
 - HDD : 60 GB 
-- host : monster1/p2 (192.168.0.128)
+- host : monster2/p2 (192.168.0.128)
 - account : p2xt (with nomos, p2x)
  - p2xt, nomos 계정은 sudoer
 

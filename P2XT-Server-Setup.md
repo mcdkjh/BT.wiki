@@ -32,7 +32,7 @@
 - p2x에서 복사한 소스를 p2xt svn에 commit하는 방법 
  - [svn 사용하기 1.4.doc](http://intra.novonetworks.com:8073/p2x/P2XT/uploads/4d91745d4ea182682ca66b71e59f9e6e/svn_사용하기_1.4.doc)
 
-- p2xt 계정을 suder로 등록하는 방법 
+- p2xt 계정을 sudoer로 등록하는 방법 
  - http://south10.tistory.com/entry/%EC%9A%B0%EB%B6%84%ED%88%AC-%EC%9D%BC%EB%B0%98-%EC%82%AC%EC%9A%A9%EC%9E%90-sudo-%EA%B6%8C%ED%95%9C-%EC%A3%BC%EA%B8%B0
 
 

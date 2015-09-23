@@ -15,6 +15,8 @@
 - MTERM_ALM : P2XT 
 - meticSV port : 4885 
 - mterm port : 9387 
+- webHub port : 5034
+- mrpDriver port : 42725
 - DB : Maria DB 
 - install path : /opt/p2xt/bin 
 - 데몬 인스턴스 크기 : 약 2 GB 

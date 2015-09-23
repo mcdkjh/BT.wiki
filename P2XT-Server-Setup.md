@@ -80,11 +80,10 @@ struct mterm_project_type mterm_project[] = {
  - mterm은 /usr/local/core 에 복사한다.
  - 위 작업은 nomos 계정에서 수행한다. 
 
-- p2xt의 경우에는 WEBHUB PORT, MRPDRIVER PORT도 수정한다. 
- - WEBHUB PORT : 5034 (webHub/include/config.h) 
- - MRPDRIVER_PORT : 42725 (mrpDriver/include/mrpDriver.h) 
+- p2xt의 경우에는 WEBHUB_PORT, MRP_UDP_PORT도 수정한다. 
+ - WEBHUB_PORT : 5034 (/home/p2xt/lib/webHub/include/config.h) 
+ - MRP_UDP_PORT : 42725 (/home/p2xt/include/mrpDriver_type.h) 
  - 이 작업은 p2xt 계정에서 수행한다. 
-
 
 ### DB 이슈 
 

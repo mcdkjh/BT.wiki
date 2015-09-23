@@ -24,7 +24,6 @@
 - p2x에서 account를 복사해서 p2xt를 만든다. 
 
  - [VCS 3.7 Linux전용 Account 복사해서 만들기 1.0.pdf] (http://intra.novonetworks.com:8073/p2x/P2XT/uploads/cc6e430a73786efed8b9e35309028150/VCS_3.7_Linux전용_Account_복사해서_만들기_1.0.pdf)
- - account 생성을 위의 문서처럼 명령어로 해도 되지만, Ubuntu 콘솔 UI로 하는 것이 좀더 편하다. 
  - .cshrc 및 .vimrc 는 SVN 관리 대상이 아니므로 적절히 복사해서 수정해서 사용한다. 
 
 - nomos -> p2xt 로긴시 password 생략하는 방법 
@@ -36,7 +35,7 @@
 
 ### VCS 이슈  
 
-- 최초에 반드시 "vcs_reconfig4 current" 명령어를 수행해야 한다. (계정별로 각각) 
+- 최초에 반드시 "vcs_reconfig4 current" 명령어를 수행해야 한다. 
 - 로그 아웃하고 다시 로그인 한다.
 - 이후부터 v, p, lib, module 등의 명령어를 사용할 수 있게 된다. 
 - p2xt의 /home/p2xt/versions/current/module.cfg에서 metisON 실행 파일명을 p2xt_main으로 수정한다. 
@@ -74,7 +73,7 @@ struct mterm_project_type mterm_project[] = {
 
 - 위의 헤더 파일이 수정되면 관련 lib 및 실행 파일을 recomile해야 한다.
  - mterm_user.h가 수정되면 mterm, mtermlib, watchdogL, watchdog, watchdogd 를 recompile한다. 
- - mterm은 /usr/local/bin에 복사한다.
+ - mterm은 /usr/local/core 에 복사한다.
  - 위 작업은 nomos 계정헤서 수행한다. 
 
 
@@ -129,6 +128,8 @@ MariaDB [P2XT]> show databases;
 
 ##### 2. p2xt lib 
  - p2xt 계정에서 makeall 실행 
+ - appGlobal 같은 모듈의 p2x 문자열을 p2xt 로 변경해야 한다.
+ - 다른 app 모듈도 ggg로 검색해서 변경한다. 
  
 ##### 3. p2xt metisON 
  - /home/p2xt/lib/metisON/include/cofig.h의 METICSV_SERVER_PORT 값을 4885로 수정한다. 
@@ -163,9 +164,20 @@ map file being generated
  - p2xt_main 실행 파일 생성 완료 !!! 
 - p2xt_main app 으로 실행해본다. 
  - 주의 : /opt/p2xt/data 디렉토리가 반드시 생성되어 있어야 한다. 
- - 만약 수행 실패하면 limer를 돌려서 log를 확인해본다. 
+ 
+###### 5.1 p2xt_main이 수행 실패할 경우 
+
+- 먼저 limer를 돌려서 log를 확인해본다.
+  - WEBHUB 포트, MRPDRIVER 포트 충돌로 시작 못하는 경우 발생
+  - appGlobal의 p2x 문자열을 p2xt로 변경하지 않아서 path 권한 문제로 죽는 경우 발생 
+
+- log가 없으면 GDB를 돌려서 crash 지점을 확인한다.
+  - http://www.unknownroad.com/rtfm/gdbtut/gdbwatch.html
+  - http://www.unknownroad.com/rtfm/gdbtut/gdbstep.html
+- 시작은 되는데 잠시후에 죽는 경우에는 valgrind를 돌려보면 도움이 된다.
+  - 실행예) valgrind p2xt_main app 
 
 
 ### 패키지 생성 이슈 
 
-- _todo_
+- TODO

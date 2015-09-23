@@ -35,8 +35,7 @@
  - [svn 사용하기 1.4.doc](http://intra.novonetworks.com:8073/p2x/P2XT/uploads/4d91745d4ea182682ca66b71e59f9e6e/svn_사용하기_1.4.doc)
 
 - p2xt 계정을 sudoer로 등록하는 방법 
- - http://south10.tistory.com/entry/%EC%9A%B0%EB%B6%84%ED%88%AC-%EC%9D%BC%EB%B0%98-%EC%82%AC%EC%9A%A9%EC%9E%90-sudo-%EA%B6%8C%ED%95%9C-%EC%A3%BC%EA%B8%B0
-
+ - [우분투 일반 사용자 sudo 권한 주기](http://south10.tistory.com/entry/%EC%9A%B0%EB%B6%84%ED%88%AC-%EC%9D%BC%EB%B0%98-%EC%82%AC%EC%9A%A9%EC%9E%90-sudo-%EA%B6%8C%ED%95%9C-%EC%A3%BC%EA%B8%B0)
 
 
 ### VCS 이슈  
@@ -138,7 +137,7 @@ MariaDB [P2XT]> show databases;
 
 ##### 2. p2xt lib 
  - p2xt 계정에서 makeall 실행 
- - appGlobal 같은 모듈의 p2x 문자열을 p2xt 로 변경해야 한다.
+ - appGlobal 같은 모듈의 "p2x" 문자열을 "p2xt"로 변경해야 한다.
  - 다른 app 모듈도 ggg로 검색해서 변경한다. 
  
 ##### 3. p2xt metisON 
@@ -180,12 +179,12 @@ map file being generated
 - 먼저 limer를 돌려서 log를 확인해본다.
 
 - log가 없으면 GDB를 돌려서 crash 지점을 확인한다.
-  - http://www.unknownroad.com/rtfm/gdbtut/gdbwatch.html
-  - http://www.unknownroad.com/rtfm/gdbtut/gdbstep.html
+  - [브레이크 거는 방법] (http://www.unknownroad.com/rtfm/gdbtut/gdbbreak.html)
+  - [Next, StepInto, Continue] (http://www.unknownroad.com/rtfm/gdbtut/gdbstep.html)
 
 - 시작은 되는데 잠시후에 죽는 경우에는 valgrind를 돌려보면 도움이 된다.
-  - 실행예) valgrind p2xt_main app 
-  - http://forum.falinux.com/zbxe/index.php?document_srl=528619&amp;mid=lecture_tip&mid=lecture_tip
+  - 실행 예) valgrind p2xt_main app 
+  - [메모리 누수 Valgrind로 막아 보자] (http://forum.falinux.com/zbxe/index.php?document_srl=528619&amp;mid=lecture_tip&mid=lecture_tip)
 
 - 수행 실패 사례 
   - WEBHUB 포트, MRPDRIVER 포트 충돌로 시작 못하는 경우가 있었다. 
